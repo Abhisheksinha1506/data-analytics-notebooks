@@ -1,4 +1,4 @@
-# Complete Data Analytics Notebook Resource
+# Data Analytics Notebooks
 
 A collection of Python Jupyter Notebooks and sample datasets covering foundational data analytics and machine learning workflows.
 
